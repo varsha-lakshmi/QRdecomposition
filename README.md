@@ -23,20 +23,18 @@ To implement QR decomposition algorithm using the Gram-Schmidt method.
 
 ## Program:
 ### Gram-Schmidt Method
-```
 
 
+<img width="1917" height="967" alt="Screenshot 2026-11-20 171451" src="https://github.com/user-attachments/assets/5156ba1c-fd12-496a-9f54-f22285dd3754" />
 
 
-
-
-
-```
 
 ## Output
-```
 
-```
+
+
+<img width="1903" height="968" alt="image" src="https://github.com/user-attachments/assets/20b57e4a-0b67-45e5-a5c9-1b5411c8eb48" />
+
 
 ## Result
 Thus the QR decomposition algorithm using the Gram-Schmidt process is written and verified the result.
